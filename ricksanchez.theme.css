@@ -1,0 +1,41 @@
+/**
+ * @name Rick Sanchez
+ * @author Miku
+ * @version 2.0.0
+ * @description Blur is the new black
+ * @source 
+ * @invite b
+ * @website 
+ * @authorId 
+ * @Miku
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa&display=swap%27');
+@import url('https://feorev.github.io/Themes/Discord/FVUI/Cores/preload.css');
+@import url('https://feorev.github.io/Themes/Discord/FVUI/assets/SubThemes/CustomBackground.css');
+@import url('https://feorev.github.io/Themes/Discord/FVUI/Addons/Events/Events.css');
+@import url('https://feorev.github.io/Themes/Discord/FVUI/Addons/ServerRings.css');
+@import url('https://feorev.github.io/Themes/Discord/FVUI/Addons/RadialStatus.css');
+
+:root {
+  --undefined: 0;
+  --color1: 30,40,50;
+  --color2: 9, 18, 24;
+  --color3: 114,208,255;
+  --undefined: 0;
+  --ColorOpacity: 1;
+  --DisableOpacity: 0;
+  --cursor: url('https://feorev.github.io/Themes/Discord/FVUI/assets/Cursor.cur');
+  --font: Comfortaa;
+  --homeicon: url('https://feorev.github.io/Themes/Discord/FVUI/assets/HomeIcon/Icon.png');
+  --undefined: 0;
+  --FVUI: Rick Fucking Sanchez;
+  --customdesc: Miku;
+  --image: url('https://i.imgur.com/7Z4JchS.jpeg');
+  --OpacityBG: 41%;
+  --BlurBG: 0px;
+}
+
+/* Any custom CSS below here */
+
+
